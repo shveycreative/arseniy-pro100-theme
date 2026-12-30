@@ -1,0 +1,37 @@
+arseniy-pro100/
+├── style.css
+├── theme.json
+├── functions.php
+├── header.php
+├── footer.php
+├── front-page.php
+├── archive-property.php
+├── taxonomy.php
+├── single-property.php
+├── archive-service.php
+├── single-service.php
+├── page-contacts.php
+├── page.php
+├── single.php
+├── archive.php
+├── search.php
+├── 404.php
+├── searchform.php
+├── inc/
+│   ├── setup.php
+│   ├── helpers.php
+│   ├── post-types.php
+│   ├── meta-fields.php
+│   ├── settings.php
+│   ├── template-tags.php
+│   ├── forms.php
+│   ├── ajax.php
+│   ├── rest.php
+│   └── seo.php
+├── assets/
+│   ├── css/
+│   │   └── main.css
+│   └── js/
+│       ├── main.js
+│       └── admin.js
+└── README.md
